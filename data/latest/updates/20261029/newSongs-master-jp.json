@@ -1,0 +1,40 @@
+[
+	{
+		"title": "魔法仕掛けのファンタジア",
+		"artist": "igel",
+		"genre": 4,
+		"jacket": "dist/jackets/bbb98a33189f3afef338d905f94c702d.jpg",
+		"isDX": true,
+		"levels": {
+			"basic": "5.0",
+			"advanced": "8.0",
+			"expert": "12.2",
+			"master": "14.8"
+		},
+		"noteCounts": {
+			"basic": "206",
+			"advanced": "291",
+			"expert": "617",
+			"master": "1055"
+		}
+	},
+	{
+		"title": "Happy Halloween",
+		"artist": " Junky feat. 鏡音リン",
+		"genre": 1,
+		"jacket": "dist/jackets/ec364c0731f541258adb91a478f70852.jpg",
+		"isDX": true,
+		"levels": {
+			"basic": "2.0",
+			"advanced": "5.8",
+			"expert": "9.8",
+			"master": "13.5"
+		},
+		"noteCounts": {
+			"basic": "143",
+			"advanced": "245",
+			"expert": "363",
+			"master": "417"
+		}
+	}
+]

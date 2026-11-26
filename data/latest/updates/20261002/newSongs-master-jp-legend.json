@@ -1,0 +1,21 @@
+[
+	{
+		"title": "OV3RCLOCK",
+		"artist": "Alicemetix",
+		"genre": 4,
+		"jacket": "dist/jackets/360427dd3d2c96ca.png",
+		"isDX": true,
+		"levels": {
+			"basic": "6.0",
+			"advanced": "7.9",
+			"expert": "12.6",
+			"master": "14.8"
+		},
+		"noteCounts": {
+			"basic": "229",
+			"advanced": "281",
+			"expert": "548",
+			"master": "927"
+		}
+	}
+]
