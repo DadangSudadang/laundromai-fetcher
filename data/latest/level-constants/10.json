@@ -126,7 +126,7 @@
 		"constant": 0
 	},
 	{
-		"orderId": 127,
+		"orderId": 128,
 		"title": "愛言葉V",
 		"genre": 1,
 		"isDX": true,
@@ -135,7 +135,7 @@
 		"constant": 0
 	},
 	{
-		"orderId": 128,
+		"orderId": 129,
 		"title": "PPPP (feat. Hatsune Miku, Kasane Teto)",
 		"genre": 1,
 		"isDX": true,
@@ -144,7 +144,7 @@
 		"constant": 0
 	},
 	{
-		"orderId": 143,
+		"orderId": 144,
 		"title": "トンデモワンダーズ",
 		"genre": 1,
 		"isDX": true,
@@ -153,7 +153,7 @@
 		"constant": 0
 	},
 	{
-		"orderId": 151,
+		"orderId": 152,
 		"title": "セカイ",
 		"genre": 1,
 		"isDX": true,
@@ -162,7 +162,7 @@
 		"constant": 0
 	},
 	{
-		"orderId": 155,
+		"orderId": 156,
 		"title": "RAD DOGS",
 		"genre": 1,
 		"isDX": true,
@@ -171,7 +171,7 @@
 		"constant": 0
 	},
 	{
-		"orderId": 156,
+		"orderId": 157,
 		"title": "劣等上等",
 		"genre": 1,
 		"isDX": true,
@@ -180,7 +180,7 @@
 		"constant": 0
 	},
 	{
-		"orderId": 166,
+		"orderId": 167,
 		"title": "2代目閻魔",
 		"genre": 1,
 		"isDX": true,
@@ -189,7 +189,7 @@
 		"constant": 0
 	},
 	{
-		"orderId": 170,
+		"orderId": 171,
 		"title": "サイエンス",
 		"genre": 1,
 		"isDX": true,
@@ -198,7 +198,7 @@
 		"constant": 0
 	},
 	{
-		"orderId": 174,
+		"orderId": 175,
 		"title": "つづみぐさ",
 		"genre": 1,
 		"isDX": true,
@@ -207,7 +207,7 @@
 		"constant": 0
 	},
 	{
-		"orderId": 203,
+		"orderId": 204,
 		"title": "QUEEN",
 		"genre": 1,
 		"isDX": true,
@@ -216,7 +216,7 @@
 		"constant": 0
 	},
 	{
-		"orderId": 209,
+		"orderId": 210,
 		"title": "ライアーダンサー",
 		"genre": 1,
 		"isDX": true,
@@ -225,7 +225,7 @@
 		"constant": 0
 	},
 	{
-		"orderId": 216,
+		"orderId": 217,
 		"title": "僕は空気が嫁ない",
 		"genre": 1,
 		"isDX": true,
@@ -234,7 +234,7 @@
 		"constant": 0
 	},
 	{
-		"orderId": 228,
+		"orderId": 229,
 		"title": "ノンブレス・オブリージュ",
 		"genre": 1,
 		"isDX": true,
@@ -243,7 +243,7 @@
 		"constant": 0
 	},
 	{
-		"orderId": 238,
+		"orderId": 239,
 		"title": "ジャンキーナイトタウンオーケストラ",
 		"genre": 1,
 		"isDX": true,
@@ -252,7 +252,7 @@
 		"constant": 0
 	},
 	{
-		"orderId": 241,
+		"orderId": 242,
 		"title": "リアライズ",
 		"genre": 1,
 		"isDX": true,
@@ -261,7 +261,7 @@
 		"constant": 0
 	},
 	{
-		"orderId": 262,
+		"orderId": 263,
 		"title": "三日月ステップ 2023",
 		"genre": 1,
 		"isDX": true,
@@ -270,7 +270,7 @@
 		"constant": 0
 	},
 	{
-		"orderId": 274,
+		"orderId": 275,
 		"title": "ゴーゴー幽霊船",
 		"genre": 1,
 		"isDX": true,
@@ -279,7 +279,7 @@
 		"constant": 0
 	},
 	{
-		"orderId": 301,
+		"orderId": 302,
 		"title": "ボッカデラベリタ",
 		"genre": 1,
 		"isDX": true,
@@ -288,7 +288,7 @@
 		"constant": 0
 	},
 	{
-		"orderId": 318,
+		"orderId": 319,
 		"title": "命ばっかり",
 		"genre": 1,
 		"isDX": false,
@@ -297,7 +297,7 @@
 		"constant": 0
 	},
 	{
-		"orderId": 332,
+		"orderId": 333,
 		"title": "エイリアンエイリアン",
 		"genre": 1,
 		"isDX": false,
@@ -306,7 +306,7 @@
 		"constant": 0
 	},
 	{
-		"orderId": 355,
+		"orderId": 356,
 		"title": "ノイローゼ",
 		"genre": 1,
 		"isDX": true,
@@ -315,7 +315,7 @@
 		"constant": 0
 	},
 	{
-		"orderId": 367,
+		"orderId": 368,
 		"title": "恋愛裁判",
 		"genre": 1,
 		"isDX": false,
@@ -324,7 +324,7 @@
 		"constant": 0
 	},
 	{
-		"orderId": 377,
+		"orderId": 378,
 		"title": "すーぱーぬこになれんかった",
 		"genre": 1,
 		"isDX": true,
@@ -333,7 +333,7 @@
 		"constant": 0
 	},
 	{
-		"orderId": 387,
+		"orderId": 388,
 		"title": "アカツキアライヴァル",
 		"genre": 1,
 		"isDX": true,
@@ -342,7 +342,7 @@
 		"constant": 0
 	},
 	{
-		"orderId": 390,
+		"orderId": 391,
 		"title": "ポッピンキャンディ☆フィーバー！",
 		"genre": 1,
 		"isDX": true,
@@ -351,7 +351,7 @@
 		"constant": 0
 	},
 	{
-		"orderId": 392,
+		"orderId": 393,
 		"title": "スターリースカイ☆パレード",
 		"genre": 1,
 		"isDX": true,
@@ -360,7 +360,7 @@
 		"constant": 0
 	},
 	{
-		"orderId": 410,
+		"orderId": 411,
 		"title": "阿吽のビーツ",
 		"genre": 1,
 		"isDX": true,
@@ -369,7 +369,7 @@
 		"constant": 0
 	},
 	{
-		"orderId": 416,
+		"orderId": 417,
 		"title": "深海シティアンダーグラウンド",
 		"genre": 1,
 		"isDX": true,
@@ -378,7 +378,7 @@
 		"constant": 0
 	},
 	{
-		"orderId": 426,
+		"orderId": 427,
 		"title": "Strobe♡Girl",
 		"genre": 1,
 		"isDX": true,
@@ -387,7 +387,7 @@
 		"constant": 0
 	},
 	{
-		"orderId": 443,
+		"orderId": 444,
 		"title": "バイオレンストリガー",
 		"genre": 1,
 		"isDX": true,
@@ -396,7 +396,7 @@
 		"constant": 0
 	},
 	{
-		"orderId": 456,
+		"orderId": 457,
 		"title": "トルコ行進曲 - オワタ＼(^o^)／",
 		"genre": 1,
 		"isDX": false,
@@ -405,7 +405,7 @@
 		"constant": 0
 	},
 	{
-		"orderId": 461,
+		"orderId": 462,
 		"title": "天ノ弱",
 		"genre": 1,
 		"isDX": true,
@@ -414,7 +414,7 @@
 		"constant": 0
 	},
 	{
-		"orderId": 470,
+		"orderId": 471,
 		"title": "フリィダム ロリィタ",
 		"genre": 1,
 		"isDX": false,
@@ -423,7 +423,7 @@
 		"constant": 0
 	},
 	{
-		"orderId": 537,
+		"orderId": 538,
 		"title": "明星ロケット",
 		"genre": 2,
 		"isDX": false,
@@ -432,7 +432,7 @@
 		"constant": 0
 	},
 	{
-		"orderId": 546,
+		"orderId": 547,
 		"title": "三妖精SAY YA!!!",
 		"genre": 2,
 		"isDX": true,
@@ -441,7 +441,7 @@
 		"constant": 0
 	},
 	{
-		"orderId": 575,
+		"orderId": 576,
 		"title": "魔理沙は大変なものを盗んでいきました",
 		"genre": 2,
 		"isDX": true,
@@ -450,7 +450,7 @@
 		"constant": 0
 	},
 	{
-		"orderId": 586,
+		"orderId": 587,
 		"title": "紅に染まる恋の花",
 		"genre": 2,
 		"isDX": true,
@@ -459,7 +459,7 @@
 		"constant": 0
 	},
 	{
-		"orderId": 590,
+		"orderId": 591,
 		"title": "月に叢雲華に風",
 		"genre": 2,
 		"isDX": false,
@@ -468,7 +468,7 @@
 		"constant": 0
 	},
 	{
-		"orderId": 592,
+		"orderId": 593,
 		"title": "つるぺったん",
 		"genre": 2,
 		"isDX": true,
@@ -477,7 +477,7 @@
 		"constant": 0
 	},
 	{
-		"orderId": 594,
+		"orderId": 595,
 		"title": "sweet little sister",
 		"genre": 2,
 		"isDX": true,
@@ -486,7 +486,7 @@
 		"constant": 0
 	},
 	{
-		"orderId": 599,
+		"orderId": 600,
 		"title": "銀のめぐり",
 		"genre": 2,
 		"isDX": true,
@@ -495,7 +495,7 @@
 		"constant": 0
 	},
 	{
-		"orderId": 602,
+		"orderId": 603,
 		"title": "ロストワードクロニカル",
 		"genre": 2,
 		"isDX": true,
@@ -504,7 +504,7 @@
 		"constant": 0
 	},
 	{
-		"orderId": 604,
+		"orderId": 605,
 		"title": "紅星ミゼラブル～廃憶編",
 		"genre": 2,
 		"isDX": true,
@@ -513,7 +513,7 @@
 		"constant": 0
 	},
 	{
-		"orderId": 605,
+		"orderId": 606,
 		"title": "Sweets Time",
 		"genre": 2,
 		"isDX": true,
@@ -522,7 +522,7 @@
 		"constant": 0
 	},
 	{
-		"orderId": 610,
+		"orderId": 611,
 		"title": "みんなの",
 		"genre": 2,
 		"isDX": false,
@@ -531,7 +531,7 @@
 		"constant": 0
 	},
 	{
-		"orderId": 669,
+		"orderId": 670,
 		"title": "Halzion",
 		"genre": 3,
 		"isDX": true,
@@ -540,7 +540,7 @@
 		"constant": 0
 	},
 	{
-		"orderId": 689,
+		"orderId": 690,
 		"title": "エンジェル ドリーム",
 		"genre": 3,
 		"isDX": true,
@@ -549,7 +549,7 @@
 		"constant": 0
 	},
 	{
-		"orderId": 742,
+		"orderId": 743,
 		"title": "Lights of Muse",
 		"genre": 3,
 		"isDX": true,
@@ -558,7 +558,7 @@
 		"constant": 0
 	},
 	{
-		"orderId": 816,
+		"orderId": 817,
 		"title": "カラッポ・ノンフィクション",
 		"genre": 3,
 		"isDX": true,
@@ -567,7 +567,7 @@
 		"constant": 0
 	},
 	{
-		"orderId": 826,
+		"orderId": 827,
 		"title": "MOBILYS",
 		"genre": 3,
 		"isDX": true,
@@ -576,7 +576,7 @@
 		"constant": 0
 	},
 	{
-		"orderId": 886,
+		"orderId": 887,
 		"title": "天国と地獄",
 		"genre": 3,
 		"isDX": false,
@@ -585,7 +585,7 @@
 		"constant": 0
 	},
 	{
-		"orderId": 887,
+		"orderId": 888,
 		"title": "きみのためなら死ねる",
 		"genre": 3,
 		"isDX": false,
@@ -594,7 +594,7 @@
 		"constant": 0
 	},
 	{
-		"orderId": 910,
+		"orderId": 911,
 		"title": "Living Universe",
 		"genre": 3,
 		"isDX": false,
@@ -603,7 +603,7 @@
 		"constant": 0
 	},
 	{
-		"orderId": 939,
+		"orderId": 940,
 		"title": "I’m Here (feat. Merry Kirk-Holmes)",
 		"genre": 3,
 		"isDX": true,
@@ -612,7 +612,7 @@
 		"constant": 0
 	},
 	{
-		"orderId": 948,
+		"orderId": 949,
 		"title": "Mystic Parade",
 		"genre": 4,
 		"isDX": true,
@@ -621,7 +621,7 @@
 		"constant": 0
 	},
 	{
-		"orderId": 957,
+		"orderId": 958,
 		"title": "ステップアンドライム",
 		"genre": 4,
 		"isDX": true,
@@ -630,7 +630,7 @@
 		"constant": 0
 	},
 	{
-		"orderId": 960,
+		"orderId": 961,
 		"title": "ヤミツキ",
 		"genre": 4,
 		"isDX": true,
@@ -639,7 +639,7 @@
 		"constant": 0
 	},
 	{
-		"orderId": 991,
+		"orderId": 993,
 		"title": "のじゃロリック",
 		"genre": 4,
 		"isDX": true,
@@ -648,7 +648,7 @@
 		"constant": 0
 	},
 	{
-		"orderId": 994,
+		"orderId": 996,
 		"title": "NOIZY BOUNCE",
 		"genre": 4,
 		"isDX": true,
@@ -657,7 +657,7 @@
 		"constant": 0
 	},
 	{
-		"orderId": 1012,
+		"orderId": 1014,
 		"title": "プリズム△▽リズム",
 		"genre": 4,
 		"isDX": true,
@@ -666,7 +666,7 @@
 		"constant": 0
 	},
 	{
-		"orderId": 1035,
+		"orderId": 1037,
 		"title": "ｉｓｏｐｈｏｔｅ",
 		"genre": 4,
 		"isDX": true,
@@ -675,7 +675,7 @@
 		"constant": 0
 	},
 	{
-		"orderId": 1038,
+		"orderId": 1040,
 		"title": "トリアージ",
 		"genre": 4,
 		"isDX": true,
@@ -684,7 +684,7 @@
 		"constant": 0
 	},
 	{
-		"orderId": 1048,
+		"orderId": 1050,
 		"title": "ユメヒバナ",
 		"genre": 4,
 		"isDX": true,
@@ -693,7 +693,7 @@
 		"constant": 0
 	},
 	{
-		"orderId": 1091,
+		"orderId": 1093,
 		"title": "オトヒメモリー☆ウタゲーション",
 		"genre": 4,
 		"isDX": true,
@@ -702,7 +702,7 @@
 		"constant": 0
 	},
 	{
-		"orderId": 1124,
+		"orderId": 1126,
 		"title": "犬日和。",
 		"genre": 4,
 		"isDX": false,
@@ -711,7 +711,7 @@
 		"constant": 0
 	},
 	{
-		"orderId": 1128,
+		"orderId": 1130,
 		"title": "オレンジの夏",
 		"genre": 4,
 		"isDX": false,
@@ -720,7 +720,7 @@
 		"constant": 0
 	},
 	{
-		"orderId": 1242,
+		"orderId": 1244,
 		"title": "Round Round Spinning Around",
 		"genre": 4,
 		"isDX": true,
@@ -729,7 +729,7 @@
 		"constant": 0
 	},
 	{
-		"orderId": 1262,
+		"orderId": 1264,
 		"title": "時計の国のジェミニ",
 		"genre": 4,
 		"isDX": true,
@@ -738,7 +738,7 @@
 		"constant": 0
 	},
 	{
-		"orderId": 1357,
+		"orderId": 1359,
 		"title": "WakeUP MakeUP FEVER!",
 		"genre": 5,
 		"isDX": true,
@@ -747,7 +747,7 @@
 		"constant": 0
 	},
 	{
-		"orderId": 1362,
+		"orderId": 1364,
 		"title": "Splash Dance!!",
 		"genre": 5,
 		"isDX": true,
@@ -756,7 +756,7 @@
 		"constant": 0
 	},
 	{
-		"orderId": 1366,
+		"orderId": 1368,
 		"title": "キミは“見ていたね”？",
 		"genre": 5,
 		"isDX": true,
@@ -765,7 +765,7 @@
 		"constant": 0
 	},
 	{
-		"orderId": 1425,
+		"orderId": 1427,
 		"title": "サウンドプレイヤー",
 		"genre": 5,
 		"isDX": true,
@@ -774,7 +774,7 @@
 		"constant": 0
 	},
 	{
-		"orderId": 1448,
+		"orderId": 1450,
 		"title": "みなえをチェック！",
 		"genre": 5,
 		"isDX": true,
@@ -783,7 +783,7 @@
 		"constant": 0
 	},
 	{
-		"orderId": 1450,
+		"orderId": 1452,
 		"title": "We Are Us",
 		"genre": 5,
 		"isDX": true,
@@ -792,7 +792,7 @@
 		"constant": 0
 	},
 	{
-		"orderId": 1459,
+		"orderId": 1461,
 		"title": "MUSIC PЯAYER",
 		"genre": 5,
 		"isDX": true,
@@ -801,7 +801,7 @@
 		"constant": 0
 	},
 	{
-		"orderId": 1466,
+		"orderId": 1468,
 		"title": "Ghost Dance",
 		"genre": 5,
 		"isDX": true,
@@ -810,7 +810,7 @@
 		"constant": 0
 	},
 	{
-		"orderId": 1487,
+		"orderId": 1489,
 		"title": "はちみつアドベンチャー",
 		"genre": 5,
 		"isDX": true,
@@ -855,7 +855,7 @@
 		"constant": 1
 	},
 	{
-		"orderId": 197,
+		"orderId": 198,
 		"title": "二息歩行",
 		"genre": 1,
 		"isDX": false,
@@ -864,7 +864,7 @@
 		"constant": 1
 	},
 	{
-		"orderId": 198,
+		"orderId": 199,
 		"title": "むかしむかしのきょうのぼく",
 		"genre": 1,
 		"isDX": false,
@@ -873,7 +873,7 @@
 		"constant": 1
 	},
 	{
-		"orderId": 333,
+		"orderId": 334,
 		"title": "パーフェクト生命",
 		"genre": 1,
 		"isDX": false,
@@ -882,7 +882,7 @@
 		"constant": 1
 	},
 	{
-		"orderId": 368,
+		"orderId": 369,
 		"title": "からくりピエロ",
 		"genre": 1,
 		"isDX": false,
@@ -891,7 +891,7 @@
 		"constant": 1
 	},
 	{
-		"orderId": 381,
+		"orderId": 382,
 		"title": "しんでしまうとはなさけない！",
 		"genre": 1,
 		"isDX": false,
@@ -900,7 +900,7 @@
 		"constant": 1
 	},
 	{
-		"orderId": 398,
+		"orderId": 399,
 		"title": "やめろ！聴くな！",
 		"genre": 1,
 		"isDX": false,
@@ -909,7 +909,7 @@
 		"constant": 1
 	},
 	{
-		"orderId": 488,
+		"orderId": 489,
 		"title": "不毛！",
 		"genre": 1,
 		"isDX": false,
@@ -918,7 +918,7 @@
 		"constant": 1
 	},
 	{
-		"orderId": 1374,
+		"orderId": 1376,
 		"title": "タテマエと本心の大乱闘",
 		"genre": 5,
 		"isDX": true,
@@ -927,7 +927,7 @@
 		"constant": 1
 	},
 	{
-		"orderId": 1417,
+		"orderId": 1419,
 		"title": "無敵We are one!!",
 		"genre": 5,
 		"isDX": false,
@@ -981,7 +981,7 @@
 		"constant": 2
 	},
 	{
-		"orderId": 142,
+		"orderId": 143,
 		"title": "バグ",
 		"genre": 1,
 		"isDX": true,
@@ -990,7 +990,7 @@
 		"constant": 2
 	},
 	{
-		"orderId": 148,
+		"orderId": 149,
 		"title": "はじまりの未来",
 		"genre": 1,
 		"isDX": true,
@@ -999,7 +999,7 @@
 		"constant": 2
 	},
 	{
-		"orderId": 161,
+		"orderId": 162,
 		"title": "雑魚",
 		"genre": 1,
 		"isDX": true,
@@ -1008,7 +1008,7 @@
 		"constant": 2
 	},
 	{
-		"orderId": 162,
+		"orderId": 163,
 		"title": "光線歌",
 		"genre": 1,
 		"isDX": true,
@@ -1017,7 +1017,7 @@
 		"constant": 2
 	},
 	{
-		"orderId": 175,
+		"orderId": 176,
 		"title": "熱異常",
 		"genre": 1,
 		"isDX": true,
@@ -1026,7 +1026,7 @@
 		"constant": 2
 	},
 	{
-		"orderId": 187,
+		"orderId": 188,
 		"title": "ジレンマ",
 		"genre": 1,
 		"isDX": true,
@@ -1035,7 +1035,7 @@
 		"constant": 2
 	},
 	{
-		"orderId": 188,
+		"orderId": 189,
 		"title": "ヴァンパイア",
 		"genre": 1,
 		"isDX": true,
@@ -1044,7 +1044,7 @@
 		"constant": 2
 	},
 	{
-		"orderId": 199,
+		"orderId": 200,
 		"title": "モザイクロール",
 		"genre": 1,
 		"isDX": true,
@@ -1053,7 +1053,7 @@
 		"constant": 2
 	},
 	{
-		"orderId": 224,
+		"orderId": 225,
 		"title": "失敗作少女",
 		"genre": 1,
 		"isDX": true,
@@ -1062,7 +1062,7 @@
 		"constant": 2
 	},
 	{
-		"orderId": 247,
+		"orderId": 248,
 		"title": "ジェットブラック",
 		"genre": 1,
 		"isDX": true,
@@ -1071,7 +1071,7 @@
 		"constant": 2
 	},
 	{
-		"orderId": 259,
+		"orderId": 260,
 		"title": "お呪い",
 		"genre": 1,
 		"isDX": true,
@@ -1080,7 +1080,7 @@
 		"constant": 2
 	},
 	{
-		"orderId": 300,
+		"orderId": 301,
 		"title": "命に嫌われている",
 		"genre": 1,
 		"isDX": true,
@@ -1089,7 +1089,7 @@
 		"constant": 2
 	},
 	{
-		"orderId": 313,
+		"orderId": 314,
 		"title": "春嵐",
 		"genre": 1,
 		"isDX": true,
@@ -1098,7 +1098,7 @@
 		"constant": 2
 	},
 	{
-		"orderId": 382,
+		"orderId": 383,
 		"title": "エイプリルスター",
 		"genre": 1,
 		"isDX": true,
@@ -1107,7 +1107,7 @@
 		"constant": 2
 	},
 	{
-		"orderId": 417,
+		"orderId": 418,
 		"title": "KILLER B",
 		"genre": 1,
 		"isDX": true,
@@ -1116,7 +1116,7 @@
 		"constant": 2
 	},
 	{
-		"orderId": 472,
+		"orderId": 473,
 		"title": "しねばいいのに",
 		"genre": 1,
 		"isDX": false,
@@ -1125,7 +1125,7 @@
 		"constant": 2
 	},
 	{
-		"orderId": 549,
+		"orderId": 550,
 		"title": "全力ハッピーライフ",
 		"genre": 2,
 		"isDX": true,
@@ -1134,7 +1134,7 @@
 		"constant": 2
 	},
 	{
-		"orderId": 550,
+		"orderId": 551,
 		"title": "ゆけむり魂温泉 II",
 		"genre": 2,
 		"isDX": true,
@@ -1143,7 +1143,7 @@
 		"constant": 2
 	},
 	{
-		"orderId": 554,
+		"orderId": 555,
 		"title": "天狗の落とし文 feat. ｙｔｒ",
 		"genre": 2,
 		"isDX": true,
@@ -1152,7 +1152,7 @@
 		"constant": 2
 	},
 	{
-		"orderId": 583,
+		"orderId": 584,
 		"title": "げきオコスティックファイナリアリティぷんぷんマスタースパーク",
 		"genre": 2,
 		"isDX": true,
@@ -1161,7 +1161,7 @@
 		"constant": 2
 	},
 	{
-		"orderId": 588,
+		"orderId": 589,
 		"title": "泡沫、哀のまほろば",
 		"genre": 2,
 		"isDX": false,
@@ -1170,7 +1170,7 @@
 		"constant": 2
 	},
 	{
-		"orderId": 593,
+		"orderId": 594,
 		"title": "ケロ⑨destiny",
 		"genre": 2,
 		"isDX": true,
@@ -1179,7 +1179,7 @@
 		"constant": 2
 	},
 	{
-		"orderId": 607,
+		"orderId": 608,
 		"title": "下克上々",
 		"genre": 2,
 		"isDX": true,
@@ -1188,7 +1188,7 @@
 		"constant": 2
 	},
 	{
-		"orderId": 632,
+		"orderId": 633,
 		"title": "Starlight Dance Floor",
 		"genre": 2,
 		"isDX": false,
@@ -1197,7 +1197,7 @@
 		"constant": 2
 	},
 	{
-		"orderId": 645,
+		"orderId": 646,
 		"title": "Paranoia",
 		"genre": 2,
 		"isDX": false,
@@ -1206,7 +1206,7 @@
 		"constant": 2
 	},
 	{
-		"orderId": 672,
+		"orderId": 673,
 		"title": "彩りキャンバス",
 		"genre": 3,
 		"isDX": true,
@@ -1215,7 +1215,7 @@
 		"constant": 2
 	},
 	{
-		"orderId": 743,
+		"orderId": 744,
 		"title": "tape/stop/night",
 		"genre": 3,
 		"isDX": true,
@@ -1224,7 +1224,7 @@
 		"constant": 2
 	},
 	{
-		"orderId": 764,
+		"orderId": 765,
 		"title": "セイクリッド　ルイン",
 		"genre": 3,
 		"isDX": false,
@@ -1233,7 +1233,7 @@
 		"constant": 2
 	},
 	{
-		"orderId": 828,
+		"orderId": 829,
 		"title": "Saika",
 		"genre": 3,
 		"isDX": true,
@@ -1242,7 +1242,7 @@
 		"constant": 2
 	},
 	{
-		"orderId": 911,
+		"orderId": 912,
 		"title": "Ignite Infinity",
 		"genre": 3,
 		"isDX": true,
@@ -1251,7 +1251,7 @@
 		"constant": 2
 	},
 	{
-		"orderId": 1029,
+		"orderId": 1031,
 		"title": "Falling",
 		"genre": 4,
 		"isDX": true,
@@ -1260,7 +1260,7 @@
 		"constant": 2
 	},
 	{
-		"orderId": 1051,
+		"orderId": 1053,
 		"title": "REAL VOICE",
 		"genre": 4,
 		"isDX": true,
@@ -1269,7 +1269,7 @@
 		"constant": 2
 	},
 	{
-		"orderId": 1056,
+		"orderId": 1058,
 		"title": "Ututu",
 		"genre": 4,
 		"isDX": true,
@@ -1278,7 +1278,7 @@
 		"constant": 2
 	},
 	{
-		"orderId": 1062,
+		"orderId": 1064,
 		"title": "♡マイマイマイラブ♡",
 		"genre": 4,
 		"isDX": true,
@@ -1287,7 +1287,7 @@
 		"constant": 2
 	},
 	{
-		"orderId": 1106,
+		"orderId": 1108,
 		"title": "Believe the Rainbow",
 		"genre": 4,
 		"isDX": false,
@@ -1296,7 +1296,7 @@
 		"constant": 2
 	},
 	{
-		"orderId": 1119,
+		"orderId": 1121,
 		"title": "True Love Song",
 		"genre": 4,
 		"isDX": false,
@@ -1305,7 +1305,7 @@
 		"constant": 2
 	},
 	{
-		"orderId": 1253,
+		"orderId": 1255,
 		"title": "Alea jacta est!",
 		"genre": 4,
 		"isDX": false,
@@ -1314,7 +1314,7 @@
 		"constant": 2
 	},
 	{
-		"orderId": 1292,
+		"orderId": 1294,
 		"title": "Lividi",
 		"genre": 4,
 		"isDX": false,
@@ -1323,7 +1323,7 @@
 		"constant": 2
 	},
 	{
-		"orderId": 1372,
+		"orderId": 1374,
 		"title": "ポケットからぬりつぶせ！",
 		"genre": 5,
 		"isDX": true,
@@ -1332,7 +1332,7 @@
 		"constant": 2
 	},
 	{
-		"orderId": 1376,
+		"orderId": 1378,
 		"title": "ぱくぱく☆がーる",
 		"genre": 5,
 		"isDX": true,
@@ -1341,7 +1341,7 @@
 		"constant": 2
 	},
 	{
-		"orderId": 1447,
+		"orderId": 1449,
 		"title": "単一指向性オーバーブルーム",
 		"genre": 5,
 		"isDX": true,
@@ -1350,7 +1350,7 @@
 		"constant": 2
 	},
 	{
-		"orderId": 1449,
+		"orderId": 1451,
 		"title": "Agitation！",
 		"genre": 5,
 		"isDX": true,
@@ -1359,7 +1359,7 @@
 		"constant": 2
 	},
 	{
-		"orderId": 1496,
+		"orderId": 1498,
 		"title": "World Vanquisher",
 		"genre": 5,
 		"isDX": false,
@@ -1368,7 +1368,7 @@
 		"constant": 2
 	},
 	{
-		"orderId": 1500,
+		"orderId": 1502,
 		"title": "怒槌",
 		"genre": 5,
 		"isDX": false,
@@ -1377,7 +1377,7 @@
 		"constant": 2
 	},
 	{
-		"orderId": 1506,
+		"orderId": 1508,
 		"title": "エンドマークに希望と涙を添えて",
 		"genre": 5,
 		"isDX": false,
@@ -1395,7 +1395,7 @@
 		"constant": 3
 	},
 	{
-		"orderId": 270,
+		"orderId": 271,
 		"title": "WORLD'S END UMBRELLA",
 		"genre": 1,
 		"isDX": false,
@@ -1404,7 +1404,7 @@
 		"constant": 3
 	},
 	{
-		"orderId": 289,
+		"orderId": 290,
 		"title": "グリーンライツ・セレナーデ",
 		"genre": 1,
 		"isDX": true,
@@ -1413,7 +1413,7 @@
 		"constant": 3
 	},
 	{
-		"orderId": 320,
+		"orderId": 321,
 		"title": "フィクサー",
 		"genre": 1,
 		"isDX": false,
@@ -1422,7 +1422,7 @@
 		"constant": 3
 	},
 	{
-		"orderId": 405,
+		"orderId": 406,
 		"title": "アカリがやってきたぞっ",
 		"genre": 1,
 		"isDX": true,
@@ -1431,7 +1431,7 @@
 		"constant": 3
 	},
 	{
-		"orderId": 448,
+		"orderId": 449,
 		"title": "アゲアゲアゲイン",
 		"genre": 1,
 		"isDX": false,
@@ -1440,7 +1440,7 @@
 		"constant": 3
 	},
 	{
-		"orderId": 468,
+		"orderId": 469,
 		"title": "えれくとりっく・えんじぇぅ",
 		"genre": 1,
 		"isDX": false,
@@ -1449,7 +1449,7 @@
 		"constant": 3
 	},
 	{
-		"orderId": 871,
+		"orderId": 872,
 		"title": "時空を超えて久しぶり！",
 		"genre": 3,
 		"isDX": false,
@@ -1458,7 +1458,7 @@
 		"constant": 3
 	},
 	{
-		"orderId": 1058,
+		"orderId": 1060,
 		"title": "超常マイマイン",
 		"genre": 4,
 		"isDX": true,
@@ -1467,7 +1467,7 @@
 		"constant": 3
 	},
 	{
-		"orderId": 1060,
+		"orderId": 1062,
 		"title": "でらっくmaimai♪てんてこまい!",
 		"genre": 4,
 		"isDX": true,
@@ -1476,7 +1476,7 @@
 		"constant": 3
 	},
 	{
-		"orderId": 1231,
+		"orderId": 1233,
 		"title": "天火明命",
 		"genre": 4,
 		"isDX": false,
@@ -1485,7 +1485,7 @@
 		"constant": 3
 	},
 	{
-		"orderId": 1318,
+		"orderId": 1320,
 		"title": "Schwarzschild",
 		"genre": 4,
 		"isDX": false,
@@ -1512,7 +1512,7 @@
 		"constant": 4
 	},
 	{
-		"orderId": 163,
+		"orderId": 164,
 		"title": "電脳眠眠猫",
 		"genre": 1,
 		"isDX": true,
@@ -1521,7 +1521,7 @@
 		"constant": 4
 	},
 	{
-		"orderId": 191,
+		"orderId": 192,
 		"title": "アンドロイドガール",
 		"genre": 1,
 		"isDX": true,
@@ -1530,7 +1530,7 @@
 		"constant": 4
 	},
 	{
-		"orderId": 366,
+		"orderId": 367,
 		"title": "だんだん早くなる",
 		"genre": 1,
 		"isDX": false,
@@ -1539,7 +1539,7 @@
 		"constant": 4
 	},
 	{
-		"orderId": 384,
+		"orderId": 385,
 		"title": "フキゲンワルツ",
 		"genre": 1,
 		"isDX": false,
@@ -1548,7 +1548,7 @@
 		"constant": 4
 	},
 	{
-		"orderId": 474,
+		"orderId": 475,
 		"title": "キレキャリオン",
 		"genre": 1,
 		"isDX": false,
@@ -1557,7 +1557,7 @@
 		"constant": 4
 	},
 	{
-		"orderId": 522,
+		"orderId": 523,
 		"title": "ナイト・オブ・ナイツ (Cranky Remix)",
 		"genre": 2,
 		"isDX": true,
@@ -1566,7 +1566,7 @@
 		"constant": 4
 	},
 	{
-		"orderId": 532,
+		"orderId": 533,
 		"title": "Yet Another ”drizzly rain”",
 		"genre": 2,
 		"isDX": false,
@@ -1575,7 +1575,7 @@
 		"constant": 4
 	},
 	{
-		"orderId": 574,
+		"orderId": 575,
 		"title": "チルノのパーフェクトさんすう教室",
 		"genre": 2,
 		"isDX": false,
@@ -1584,7 +1584,7 @@
 		"constant": 4
 	},
 	{
-		"orderId": 611,
+		"orderId": 612,
 		"title": "幻想のサテライト",
 		"genre": 2,
 		"isDX": true,
@@ -1593,7 +1593,7 @@
 		"constant": 4
 	},
 	{
-		"orderId": 634,
+		"orderId": 635,
 		"title": "願いを呼ぶ季節",
 		"genre": 2,
 		"isDX": false,
@@ -1602,7 +1602,7 @@
 		"constant": 4
 	},
 	{
-		"orderId": 973,
+		"orderId": 974,
 		"title": "悪戯",
 		"genre": 4,
 		"isDX": false,
@@ -1611,7 +1611,7 @@
 		"constant": 4
 	},
 	{
-		"orderId": 1046,
+		"orderId": 1048,
 		"title": "オリフィス",
 		"genre": 4,
 		"isDX": true,
@@ -1620,7 +1620,7 @@
 		"constant": 4
 	},
 	{
-		"orderId": 1052,
+		"orderId": 1054,
 		"title": "シエルブルーマルシェ",
 		"genre": 4,
 		"isDX": true,
@@ -1629,7 +1629,7 @@
 		"constant": 4
 	},
 	{
-		"orderId": 1165,
+		"orderId": 1167,
 		"title": "Our Wrenally",
 		"genre": 4,
 		"isDX": false,
@@ -1638,7 +1638,7 @@
 		"constant": 4
 	},
 	{
-		"orderId": 1324,
+		"orderId": 1326,
 		"title": "AMAZING MIGHTYYYY!!!!",
 		"genre": 4,
 		"isDX": false,
@@ -1764,7 +1764,7 @@
 		"constant": 5
 	},
 	{
-		"orderId": 131,
+		"orderId": 132,
 		"title": "メズマライザー",
 		"genre": 1,
 		"isDX": true,
@@ -1773,7 +1773,7 @@
 		"constant": 5
 	},
 	{
-		"orderId": 134,
+		"orderId": 135,
 		"title": "ダイダイダイダイダイキライ",
 		"genre": 1,
 		"isDX": true,
@@ -1782,7 +1782,7 @@
 		"constant": 5
 	},
 	{
-		"orderId": 145,
+		"orderId": 146,
 		"title": "てらてら",
 		"genre": 1,
 		"isDX": true,
@@ -1791,7 +1791,7 @@
 		"constant": 5
 	},
 	{
-		"orderId": 157,
+		"orderId": 158,
 		"title": "にっこり^^調査隊のテーマ",
 		"genre": 1,
 		"isDX": true,
@@ -1800,7 +1800,7 @@
 		"constant": 5
 	},
 	{
-		"orderId": 168,
+		"orderId": 169,
 		"title": "Intergalactic Bound",
 		"genre": 1,
 		"isDX": true,
@@ -1809,7 +1809,7 @@
 		"constant": 5
 	},
 	{
-		"orderId": 178,
+		"orderId": 179,
 		"title": "バベル",
 		"genre": 1,
 		"isDX": true,
@@ -1818,7 +1818,7 @@
 		"constant": 5
 	},
 	{
-		"orderId": 237,
+		"orderId": 238,
 		"title": "エゴロック",
 		"genre": 1,
 		"isDX": true,
@@ -1827,7 +1827,7 @@
 		"constant": 5
 	},
 	{
-		"orderId": 244,
+		"orderId": 245,
 		"title": "ヒアソビ",
 		"genre": 1,
 		"isDX": true,
@@ -1836,7 +1836,7 @@
 		"constant": 5
 	},
 	{
-		"orderId": 279,
+		"orderId": 280,
 		"title": "デリヘル呼んだら君が来た",
 		"genre": 1,
 		"isDX": true,
@@ -1845,7 +1845,7 @@
 		"constant": 5
 	},
 	{
-		"orderId": 283,
+		"orderId": 284,
 		"title": "ずんだパーリナイ",
 		"genre": 1,
 		"isDX": true,
@@ -1854,7 +1854,7 @@
 		"constant": 5
 	},
 	{
-		"orderId": 310,
+		"orderId": 311,
 		"title": "One Step Ahead",
 		"genre": 1,
 		"isDX": true,
@@ -1863,7 +1863,7 @@
 		"constant": 5
 	},
 	{
-		"orderId": 330,
+		"orderId": 331,
 		"title": "彗星ハネムーン",
 		"genre": 1,
 		"isDX": false,
@@ -1872,7 +1872,7 @@
 		"constant": 5
 	},
 	{
-		"orderId": 353,
+		"orderId": 354,
 		"title": "秋の未確認生物",
 		"genre": 1,
 		"isDX": true,
@@ -1881,7 +1881,7 @@
 		"constant": 5
 	},
 	{
-		"orderId": 363,
+		"orderId": 364,
 		"title": "スターナイトスノウ",
 		"genre": 1,
 		"isDX": false,
@@ -1890,7 +1890,7 @@
 		"constant": 5
 	},
 	{
-		"orderId": 376,
+		"orderId": 377,
 		"title": "ロールプレイングゲーム",
 		"genre": 1,
 		"isDX": false,
@@ -1899,7 +1899,7 @@
 		"constant": 5
 	},
 	{
-		"orderId": 402,
+		"orderId": 403,
 		"title": "ありきたりな恋の歌",
 		"genre": 1,
 		"isDX": true,
@@ -1908,7 +1908,7 @@
 		"constant": 5
 	},
 	{
-		"orderId": 435,
+		"orderId": 436,
 		"title": "Hand in Hand",
 		"genre": 1,
 		"isDX": false,
@@ -1917,7 +1917,7 @@
 		"constant": 5
 	},
 	{
-		"orderId": 436,
+		"orderId": 437,
 		"title": "Tell Your World",
 		"genre": 1,
 		"isDX": false,
@@ -1926,7 +1926,7 @@
 		"constant": 5
 	},
 	{
-		"orderId": 544,
+		"orderId": 545,
 		"title": "無間嫉妬劇場『666』",
 		"genre": 2,
 		"isDX": true,
@@ -1935,7 +1935,7 @@
 		"constant": 5
 	},
 	{
-		"orderId": 545,
+		"orderId": 546,
 		"title": "さよならヒストリー",
 		"genre": 2,
 		"isDX": true,
@@ -1944,7 +1944,7 @@
 		"constant": 5
 	},
 	{
-		"orderId": 555,
+		"orderId": 556,
 		"title": "Idoratrize World",
 		"genre": 2,
 		"isDX": true,
@@ -1953,7 +1953,7 @@
 		"constant": 5
 	},
 	{
-		"orderId": 601,
+		"orderId": 602,
 		"title": "Spring of Dreams",
 		"genre": 2,
 		"isDX": true,
@@ -1962,7 +1962,7 @@
 		"constant": 5
 	},
 	{
-		"orderId": 613,
+		"orderId": 614,
 		"title": "響縁",
 		"genre": 2,
 		"isDX": true,
@@ -1971,7 +1971,7 @@
 		"constant": 5
 	},
 	{
-		"orderId": 617,
+		"orderId": 618,
 		"title": "永遠のメロディ",
 		"genre": 2,
 		"isDX": false,
@@ -1980,7 +1980,7 @@
 		"constant": 5
 	},
 	{
-		"orderId": 628,
+		"orderId": 629,
 		"title": "Bad Apple!! feat.nomico (REDALiCE Remix)",
 		"genre": 2,
 		"isDX": true,
@@ -1989,7 +1989,7 @@
 		"constant": 5
 	},
 	{
-		"orderId": 638,
+		"orderId": 639,
 		"title": "妖精村の月誕祭 ～Lunate Elf",
 		"genre": 2,
 		"isDX": false,
@@ -1998,7 +1998,7 @@
 		"constant": 5
 	},
 	{
-		"orderId": 666,
+		"orderId": 667,
 		"title": "天靈靈地靈靈",
 		"genre": 3,
 		"isDX": true,
@@ -2007,7 +2007,7 @@
 		"constant": 5
 	},
 	{
-		"orderId": 667,
+		"orderId": 668,
 		"title": "The Happycore Idol",
 		"genre": 3,
 		"isDX": true,
@@ -2016,7 +2016,7 @@
 		"constant": 5
 	},
 	{
-		"orderId": 674,
+		"orderId": 675,
 		"title": "Usagi Flap",
 		"genre": 3,
 		"isDX": true,
@@ -2025,7 +2025,7 @@
 		"constant": 5
 	},
 	{
-		"orderId": 719,
+		"orderId": 720,
 		"title": "お願い！コンコンお稲荷さま",
 		"genre": 3,
 		"isDX": true,
@@ -2034,7 +2034,7 @@
 		"constant": 5
 	},
 	{
-		"orderId": 787,
+		"orderId": 788,
 		"title": "BOOM! BOOM!! BOOM!!!",
 		"genre": 3,
 		"isDX": true,
@@ -2043,7 +2043,7 @@
 		"constant": 5
 	},
 	{
-		"orderId": 809,
+		"orderId": 810,
 		"title": "MAGENTA POTION",
 		"genre": 3,
 		"isDX": true,
@@ -2052,7 +2052,7 @@
 		"constant": 5
 	},
 	{
-		"orderId": 863,
+		"orderId": 864,
 		"title": "Lost Princess",
 		"genre": 3,
 		"isDX": false,
@@ -2061,7 +2061,7 @@
 		"constant": 5
 	},
 	{
-		"orderId": 864,
+		"orderId": 865,
 		"title": "キミとボクのミライ",
 		"genre": 3,
 		"isDX": false,
@@ -2070,7 +2070,7 @@
 		"constant": 5
 	},
 	{
-		"orderId": 888,
+		"orderId": 889,
 		"title": "The Great Journey",
 		"genre": 3,
 		"isDX": false,
@@ -2079,7 +2079,7 @@
 		"constant": 5
 	},
 	{
-		"orderId": 917,
+		"orderId": 918,
 		"title": "怪盗Rのテーマ",
 		"genre": 3,
 		"isDX": true,
@@ -2088,7 +2088,7 @@
 		"constant": 5
 	},
 	{
-		"orderId": 954,
+		"orderId": 955,
 		"title": "デーモンベット",
 		"genre": 4,
 		"isDX": true,
@@ -2097,7 +2097,7 @@
 		"constant": 5
 	},
 	{
-		"orderId": 1001,
+		"orderId": 1003,
 		"title": "トノサマビーム",
 		"genre": 4,
 		"isDX": true,
@@ -2106,7 +2106,7 @@
 		"constant": 5
 	},
 	{
-		"orderId": 1019,
+		"orderId": 1021,
 		"title": "Shining Ray ～僕らの絆～",
 		"genre": 4,
 		"isDX": true,
@@ -2115,7 +2115,7 @@
 		"constant": 5
 	},
 	{
-		"orderId": 1028,
+		"orderId": 1030,
 		"title": "Rainbow Rush Story",
 		"genre": 4,
 		"isDX": true,
@@ -2124,7 +2124,7 @@
 		"constant": 5
 	},
 	{
-		"orderId": 1032,
+		"orderId": 1034,
 		"title": "ホシシズク",
 		"genre": 4,
 		"isDX": true,
@@ -2133,7 +2133,7 @@
 		"constant": 5
 	},
 	{
-		"orderId": 1053,
+		"orderId": 1055,
 		"title": "共鳴",
 		"genre": 4,
 		"isDX": true,
@@ -2142,7 +2142,7 @@
 		"constant": 5
 	},
 	{
-		"orderId": 1074,
+		"orderId": 1076,
 		"title": "Scarlet Wings",
 		"genre": 4,
 		"isDX": true,
@@ -2151,7 +2151,7 @@
 		"constant": 5
 	},
 	{
-		"orderId": 1078,
+		"orderId": 1080,
 		"title": "Now or Never",
 		"genre": 4,
 		"isDX": true,
@@ -2160,7 +2160,7 @@
 		"constant": 5
 	},
 	{
-		"orderId": 1088,
+		"orderId": 1090,
 		"title": "Magical Flavor",
 		"genre": 4,
 		"isDX": true,
@@ -2169,7 +2169,7 @@
 		"constant": 5
 	},
 	{
-		"orderId": 1121,
+		"orderId": 1123,
 		"title": "おても☆Yan",
 		"genre": 4,
 		"isDX": false,
@@ -2178,7 +2178,7 @@
 		"constant": 5
 	},
 	{
-		"orderId": 1140,
+		"orderId": 1142,
 		"title": "P-qoq",
 		"genre": 4,
 		"isDX": true,
@@ -2187,7 +2187,7 @@
 		"constant": 5
 	},
 	{
-		"orderId": 1342,
+		"orderId": 1344,
 		"title": "系ぎて",
 		"genre": 4,
 		"isDX": true,
@@ -2196,7 +2196,7 @@
 		"constant": 5
 	},
 	{
-		"orderId": 1351,
+		"orderId": 1353,
 		"title": "World's end BLACKBOX",
 		"genre": 4,
 		"isDX": true,
@@ -2205,7 +2205,7 @@
 		"constant": 5
 	},
 	{
-		"orderId": 1399,
+		"orderId": 1401,
 		"title": "BOUNCE & DANCE",
 		"genre": 5,
 		"isDX": true,
@@ -2214,7 +2214,7 @@
 		"constant": 5
 	},
 	{
-		"orderId": 1415,
+		"orderId": 1417,
 		"title": "『ウソテイ』 ～一回戦せりなvsしろなvsなずな～",
 		"genre": 5,
 		"isDX": true,
@@ -2223,7 +2223,7 @@
 		"constant": 5
 	},
 	{
-		"orderId": 1442,
+		"orderId": 1444,
 		"title": "管弦楽組曲 第3番 ニ長調「第2曲（G線上のアリア）」BWV.1068-2",
 		"genre": 5,
 		"isDX": true,
@@ -2232,7 +2232,7 @@
 		"constant": 5
 	},
 	{
-		"orderId": 1451,
+		"orderId": 1453,
 		"title": "Limits",
 		"genre": 5,
 		"isDX": true,
@@ -2241,7 +2241,7 @@
 		"constant": 5
 	},
 	{
-		"orderId": 1484,
+		"orderId": 1486,
 		"title": "レーイレーイ",
 		"genre": 5,
 		"isDX": true,
