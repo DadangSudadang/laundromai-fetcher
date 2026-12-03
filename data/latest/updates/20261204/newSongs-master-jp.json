@@ -1,0 +1,78 @@
+[
+	{
+		"title": "三不粘をエロい目で見るな",
+		"artist": "山本",
+		"genre": 1,
+		"jacket": "dist/jackets/f0639968e79fb3ce.png",
+		"isDX": true,
+		"levels": {
+			"basic": "2.0",
+			"advanced": "6.0",
+			"expert": "10.0",
+			"master": "13.4"
+		},
+		"noteCounts": {
+			"basic": "147",
+			"advanced": "233",
+			"expert": "436",
+			"master": "747"
+		}
+	},
+	{
+		"title": "終わってる料理番組",
+		"artist": "かてらざわ",
+		"genre": 1,
+		"jacket": "dist/jackets/dfe04488004e6f37.png",
+		"isDX": true,
+		"levels": {
+			"basic": "2.0",
+			"advanced": "7.0",
+			"expert": "10.7",
+			"master": "13.3"
+		},
+		"noteCounts": {
+			"basic": "172",
+			"advanced": "293",
+			"expert": "537",
+			"master": "705"
+		}
+	},
+	{
+		"title": "モニタリング (Best Friend Remix)",
+		"artist": "DECO*27",
+		"genre": 1,
+		"jacket": "dist/jackets/4fe42e7eebfd49a0.png",
+		"isDX": true,
+		"levels": {
+			"basic": "2.0",
+			"advanced": "6.5",
+			"expert": "9.7",
+			"master": "13.3"
+		},
+		"noteCounts": {
+			"basic": "150",
+			"advanced": "247",
+			"expert": "368",
+			"master": "686"
+		}
+	},
+	{
+		"title": "チェリーポップ",
+		"artist": "DECO*27",
+		"genre": 1,
+		"jacket": "dist/jackets/9c54817b391c3af8.png",
+		"isDX": true,
+		"levels": {
+			"basic": "4.0",
+			"advanced": "7.7",
+			"expert": "10.8",
+			"master": "13.2"
+		},
+		"noteCounts": {
+			"basic": "220",
+			"advanced": "365",
+			"expert": "595",
+			"master": "746"
+		}
+	}
+]
