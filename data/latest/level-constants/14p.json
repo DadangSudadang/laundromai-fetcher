@@ -1,6 +1,6 @@
 [
 	{
-		"orderId": 699,
+		"orderId": 694,
 		"title": "Hurtling Boys",
 		"genre": 3,
 		"isDX": true,
@@ -9,7 +9,7 @@
 		"constant": 6
 	},
 	{
-		"orderId": 722,
+		"orderId": 717,
 		"title": "神威",
 		"genre": 3,
 		"isDX": true,
@@ -18,7 +18,7 @@
 		"constant": 6
 	},
 	{
-		"orderId": 855,
+		"orderId": 850,
 		"title": "Credits",
 		"genre": 3,
 		"isDX": false,
@@ -27,7 +27,7 @@
 		"constant": 6
 	},
 	{
-		"orderId": 904,
+		"orderId": 899,
 		"title": "源平大戦絵巻テーマソング",
 		"genre": 3,
 		"isDX": false,
@@ -36,7 +36,7 @@
 		"constant": 6
 	},
 	{
-		"orderId": 1147,
+		"orderId": 1142,
 		"title": "ジングルベル",
 		"genre": 4,
 		"isDX": true,
@@ -45,7 +45,7 @@
 		"constant": 6
 	},
 	{
-		"orderId": 1172,
+		"orderId": 1167,
 		"title": "mystique as iris",
 		"genre": 4,
 		"isDX": true,
@@ -54,7 +54,7 @@
 		"constant": 6
 	},
 	{
-		"orderId": 1175,
+		"orderId": 1170,
 		"title": "雨露霜雪",
 		"genre": 4,
 		"isDX": true,
@@ -63,7 +63,7 @@
 		"constant": 6
 	},
 	{
-		"orderId": 1187,
+		"orderId": 1182,
 		"title": "IF:U",
 		"genre": 4,
 		"isDX": true,
@@ -72,7 +72,7 @@
 		"constant": 6
 	},
 	{
-		"orderId": 1206,
+		"orderId": 1201,
 		"title": "ガラテアの螺旋",
 		"genre": 4,
 		"isDX": false,
@@ -81,7 +81,7 @@
 		"constant": 6
 	},
 	{
-		"orderId": 1213,
+		"orderId": 1208,
 		"title": "渦状銀河のシンフォニエッタ",
 		"genre": 4,
 		"isDX": true,
@@ -90,7 +90,7 @@
 		"constant": 6
 	},
 	{
-		"orderId": 1214,
+		"orderId": 1209,
 		"title": "超熊猫的周遊記（ワンダーパンダートラベラー）",
 		"genre": 4,
 		"isDX": true,
@@ -99,7 +99,7 @@
 		"constant": 6
 	},
 	{
-		"orderId": 1242,
+		"orderId": 1237,
 		"title": "Cryptarithm",
 		"genre": 4,
 		"isDX": true,
@@ -108,7 +108,7 @@
 		"constant": 6
 	},
 	{
-		"orderId": 1249,
+		"orderId": 1244,
 		"title": "Yorugao",
 		"genre": 4,
 		"isDX": true,
@@ -117,7 +117,7 @@
 		"constant": 6
 	},
 	{
-		"orderId": 1252,
+		"orderId": 1247,
 		"title": "BREaK! BREaK! BREaK!",
 		"genre": 4,
 		"isDX": true,
@@ -126,7 +126,7 @@
 		"constant": 6
 	},
 	{
-		"orderId": 1262,
+		"orderId": 1257,
 		"title": "BLACK SWAN",
 		"genre": 4,
 		"isDX": true,
@@ -135,7 +135,7 @@
 		"constant": 6
 	},
 	{
-		"orderId": 1271,
+		"orderId": 1266,
 		"title": "AMABIE",
 		"genre": 4,
 		"isDX": true,
@@ -144,7 +144,7 @@
 		"constant": 6
 	},
 	{
-		"orderId": 1314,
+		"orderId": 1309,
 		"title": "雷切-RAIKIRI-",
 		"genre": 4,
 		"isDX": false,
@@ -153,7 +153,7 @@
 		"constant": 6
 	},
 	{
-		"orderId": 1334,
+		"orderId": 1329,
 		"title": "Fragrance",
 		"genre": 4,
 		"isDX": false,
@@ -162,7 +162,7 @@
 		"constant": 6
 	},
 	{
-		"orderId": 1337,
+		"orderId": 1332,
 		"title": "Prophesy One",
 		"genre": 4,
 		"isDX": false,
@@ -171,7 +171,7 @@
 		"constant": 6
 	},
 	{
-		"orderId": 1345,
+		"orderId": 1340,
 		"title": "Get U ♭ack",
 		"genre": 4,
 		"isDX": true,
@@ -180,7 +180,7 @@
 		"constant": 6
 	},
 	{
-		"orderId": 1348,
+		"orderId": 1343,
 		"title": "ViRTUS",
 		"genre": 4,
 		"isDX": true,
@@ -189,7 +189,7 @@
 		"constant": 6
 	},
 	{
-		"orderId": 1358,
+		"orderId": 1353,
 		"title": "VERTeX (rintaro soma deconstructed remix)",
 		"genre": 4,
 		"isDX": true,
@@ -198,7 +198,7 @@
 		"constant": 6
 	},
 	{
-		"orderId": 1363,
+		"orderId": 1358,
 		"title": "Åntinomiε",
 		"genre": 4,
 		"isDX": true,
@@ -207,7 +207,7 @@
 		"constant": 6
 	},
 	{
-		"orderId": 1410,
+		"orderId": 1409,
 		"title": "Titania",
 		"genre": 5,
 		"isDX": true,
@@ -216,7 +216,7 @@
 		"constant": 6
 	},
 	{
-		"orderId": 1415,
+		"orderId": 1414,
 		"title": "脳天直撃",
 		"genre": 5,
 		"isDX": true,
@@ -225,7 +225,7 @@
 		"constant": 6
 	},
 	{
-		"orderId": 1472,
+		"orderId": 1471,
 		"title": "Λzure Vixen",
 		"genre": 5,
 		"isDX": true,
@@ -234,7 +234,7 @@
 		"constant": 6
 	},
 	{
-		"orderId": 1515,
+		"orderId": 1514,
 		"title": "TiamaT:F minor",
 		"genre": 5,
 		"isDX": false,
@@ -243,7 +243,7 @@
 		"constant": 6
 	},
 	{
-		"orderId": 1521,
+		"orderId": 1520,
 		"title": "ラストピースに祝福と栄光を",
 		"genre": 5,
 		"isDX": true,
@@ -252,7 +252,7 @@
 		"constant": 6
 	},
 	{
-		"orderId": 572,
+		"orderId": 567,
 		"title": "Re:Unknown X",
 		"genre": 2,
 		"isDX": true,
@@ -261,7 +261,7 @@
 		"constant": 7
 	},
 	{
-		"orderId": 688,
+		"orderId": 683,
 		"title": "ANiMA",
 		"genre": 3,
 		"isDX": true,
@@ -270,7 +270,7 @@
 		"constant": 7
 	},
 	{
-		"orderId": 702,
+		"orderId": 697,
 		"title": "零號車輛",
 		"genre": 3,
 		"isDX": true,
@@ -279,7 +279,7 @@
 		"constant": 7
 	},
 	{
-		"orderId": 852,
+		"orderId": 847,
 		"title": "End Time",
 		"genre": 3,
 		"isDX": false,
@@ -288,7 +288,7 @@
 		"constant": 7
 	},
 	{
-		"orderId": 998,
+		"orderId": 993,
 		"title": "Sky Trails",
 		"genre": 4,
 		"isDX": true,
@@ -297,7 +297,7 @@
 		"constant": 7
 	},
 	{
-		"orderId": 1153,
+		"orderId": 1148,
 		"title": "Valsqotch",
 		"genre": 4,
 		"isDX": true,
@@ -306,7 +306,7 @@
 		"constant": 7
 	},
 	{
-		"orderId": 1161,
+		"orderId": 1156,
 		"title": "Break The Speakers",
 		"genre": 4,
 		"isDX": true,
@@ -315,7 +315,7 @@
 		"constant": 7
 	},
 	{
-		"orderId": 1173,
+		"orderId": 1168,
 		"title": "TEmPTaTiON",
 		"genre": 4,
 		"isDX": true,
@@ -324,7 +324,7 @@
 		"constant": 7
 	},
 	{
-		"orderId": 1206,
+		"orderId": 1201,
 		"title": "ガラテアの螺旋",
 		"genre": 4,
 		"isDX": false,
@@ -333,7 +333,7 @@
 		"constant": 7
 	},
 	{
-		"orderId": 1210,
+		"orderId": 1205,
 		"title": "KHYMΞXΛ",
 		"genre": 4,
 		"isDX": true,
@@ -342,7 +342,7 @@
 		"constant": 7
 	},
 	{
-		"orderId": 1222,
+		"orderId": 1217,
 		"title": "VIIIbit Explorer",
 		"genre": 4,
 		"isDX": true,
@@ -351,7 +351,7 @@
 		"constant": 7
 	},
 	{
-		"orderId": 1226,
+		"orderId": 1221,
 		"title": "康莊大道",
 		"genre": 4,
 		"isDX": true,
@@ -360,7 +360,7 @@
 		"constant": 7
 	},
 	{
-		"orderId": 1243,
+		"orderId": 1238,
 		"title": "Metamorphosism",
 		"genre": 4,
 		"isDX": true,
@@ -369,7 +369,7 @@
 		"constant": 7
 	},
 	{
-		"orderId": 1250,
+		"orderId": 1245,
 		"title": "GIGANTØMAKHIA",
 		"genre": 4,
 		"isDX": true,
@@ -378,7 +378,7 @@
 		"constant": 7
 	},
 	{
-		"orderId": 1258,
+		"orderId": 1253,
 		"title": "Lia=Fail",
 		"genre": 4,
 		"isDX": true,
@@ -387,7 +387,7 @@
 		"constant": 7
 	},
 	{
-		"orderId": 1282,
+		"orderId": 1277,
 		"title": "Regulus",
 		"genre": 4,
 		"isDX": true,
@@ -396,7 +396,7 @@
 		"constant": 7
 	},
 	{
-		"orderId": 1313,
+		"orderId": 1308,
 		"title": "ATLAS RUSH",
 		"genre": 4,
 		"isDX": true,
@@ -405,7 +405,7 @@
 		"constant": 7
 	},
 	{
-		"orderId": 1338,
+		"orderId": 1333,
 		"title": "AMAZING MIGHTYYYY!!!!",
 		"genre": 4,
 		"isDX": false,
@@ -414,7 +414,7 @@
 		"constant": 7
 	},
 	{
-		"orderId": 1347,
+		"orderId": 1342,
 		"title": "VERTeX",
 		"genre": 4,
 		"isDX": false,
@@ -423,7 +423,7 @@
 		"constant": 7
 	},
 	{
-		"orderId": 1356,
+		"orderId": 1351,
 		"title": "系ぎて",
 		"genre": 4,
 		"isDX": true,
@@ -432,7 +432,7 @@
 		"constant": 7
 	},
 	{
-		"orderId": 1405,
+		"orderId": 1404,
 		"title": "Apollo",
 		"genre": 5,
 		"isDX": true,
@@ -441,7 +441,7 @@
 		"constant": 7
 	},
 	{
-		"orderId": 1406,
+		"orderId": 1405,
 		"title": "LAMIA",
 		"genre": 5,
 		"isDX": true,
@@ -450,7 +450,7 @@
 		"constant": 7
 	},
 	{
-		"orderId": 931,
+		"orderId": 926,
 		"title": "In Chaos",
 		"genre": 3,
 		"isDX": false,
@@ -459,7 +459,7 @@
 		"constant": 8
 	},
 	{
-		"orderId": 987,
+		"orderId": 982,
 		"title": "魔法仕掛けのファンタジア",
 		"genre": 4,
 		"isDX": true,
@@ -468,7 +468,7 @@
 		"constant": 8
 	},
 	{
-		"orderId": 1020,
+		"orderId": 1015,
 		"title": "Aegisfortia",
 		"genre": 4,
 		"isDX": true,
@@ -477,7 +477,7 @@
 		"constant": 8
 	},
 	{
-		"orderId": 1169,
+		"orderId": 1164,
 		"title": "Divide et impera!",
 		"genre": 4,
 		"isDX": true,
@@ -486,7 +486,7 @@
 		"constant": 8
 	},
 	{
-		"orderId": 1174,
+		"orderId": 1169,
 		"title": "SILENT BLUE",
 		"genre": 4,
 		"isDX": false,
@@ -495,7 +495,7 @@
 		"constant": 8
 	},
 	{
-		"orderId": 1176,
+		"orderId": 1171,
 		"title": "WiPE OUT MEMORIES",
 		"genre": 4,
 		"isDX": true,
@@ -504,7 +504,7 @@
 		"constant": 8
 	},
 	{
-		"orderId": 1178,
+		"orderId": 1173,
 		"title": "QZKago Requiem",
 		"genre": 4,
 		"isDX": false,
@@ -513,7 +513,7 @@
 		"constant": 8
 	},
 	{
-		"orderId": 1179,
+		"orderId": 1174,
 		"title": "Our Wrenally",
 		"genre": 4,
 		"isDX": false,
@@ -522,7 +522,7 @@
 		"constant": 8
 	},
 	{
-		"orderId": 1182,
+		"orderId": 1177,
 		"title": "Garakuta Doll Play",
 		"genre": 4,
 		"isDX": false,
@@ -531,7 +531,7 @@
 		"constant": 8
 	},
 	{
-		"orderId": 1196,
+		"orderId": 1191,
 		"title": "Straight into the lights",
 		"genre": 4,
 		"isDX": true,
@@ -540,7 +540,7 @@
 		"constant": 8
 	},
 	{
-		"orderId": 1205,
+		"orderId": 1200,
 		"title": "the EmpErroR",
 		"genre": 4,
 		"isDX": false,
@@ -549,7 +549,7 @@
 		"constant": 8
 	},
 	{
-		"orderId": 1217,
+		"orderId": 1212,
 		"title": "VeRForTe αRtE:VEiN",
 		"genre": 4,
 		"isDX": true,
@@ -558,7 +558,7 @@
 		"constant": 8
 	},
 	{
-		"orderId": 1233,
+		"orderId": 1228,
 		"title": "チューリングの跡",
 		"genre": 4,
 		"isDX": true,
@@ -567,7 +567,7 @@
 		"constant": 8
 	},
 	{
-		"orderId": 1239,
+		"orderId": 1234,
 		"title": "False Amber (from the Black Bazaar, Or by A Kervan Trader from the Lands Afar, Or Buried Beneath the Shifting Sands That Lead Everywhere but Nowhere)",
 		"genre": 4,
 		"isDX": true,
@@ -576,7 +576,7 @@
 		"constant": 8
 	},
 	{
-		"orderId": 1254,
+		"orderId": 1249,
 		"title": "Customized Justice",
 		"genre": 4,
 		"isDX": true,
@@ -585,7 +585,7 @@
 		"constant": 8
 	},
 	{
-		"orderId": 1267,
+		"orderId": 1262,
 		"title": "Alea jacta est!",
 		"genre": 4,
 		"isDX": false,
@@ -594,7 +594,7 @@
 		"constant": 8
 	},
 	{
-		"orderId": 1273,
+		"orderId": 1268,
 		"title": "Heavenly Blast",
 		"genre": 4,
 		"isDX": true,
@@ -603,7 +603,7 @@
 		"constant": 8
 	},
 	{
-		"orderId": 1274,
+		"orderId": 1269,
 		"title": "Glorious Crown",
 		"genre": 4,
 		"isDX": false,
@@ -612,7 +612,7 @@
 		"constant": 8
 	},
 	{
-		"orderId": 1314,
+		"orderId": 1309,
 		"title": "雷切-RAIKIRI-",
 		"genre": 4,
 		"isDX": false,
@@ -621,7 +621,7 @@
 		"constant": 8
 	},
 	{
-		"orderId": 1318,
+		"orderId": 1313,
 		"title": "Excalibur ～Revived resolution～",
 		"genre": 4,
 		"isDX": false,
@@ -630,7 +630,7 @@
 		"constant": 8
 	},
 	{
-		"orderId": 1340,
+		"orderId": 1335,
 		"title": "larva",
 		"genre": 4,
 		"isDX": false,
@@ -639,7 +639,7 @@
 		"constant": 8
 	},
 	{
-		"orderId": 1350,
+		"orderId": 1345,
 		"title": "ℝ∈Χ LUNATiCA",
 		"genre": 4,
 		"isDX": true,
@@ -648,7 +648,7 @@
 		"constant": 8
 	},
 	{
-		"orderId": 1353,
+		"orderId": 1348,
 		"title": "封焔の135秒",
 		"genre": 4,
 		"isDX": true,
@@ -657,7 +657,7 @@
 		"constant": 8
 	},
 	{
-		"orderId": 1360,
+		"orderId": 1355,
 		"title": "氷滅の135小節",
 		"genre": 4,
 		"isDX": true,
@@ -666,7 +666,7 @@
 		"constant": 8
 	},
 	{
-		"orderId": 1364,
+		"orderId": 1359,
 		"title": "FLΛME/FRΦST",
 		"genre": 4,
 		"isDX": true,
@@ -675,7 +675,7 @@
 		"constant": 8
 	},
 	{
-		"orderId": 1514,
+		"orderId": 1513,
 		"title": "怒槌",
 		"genre": 5,
 		"isDX": false,
@@ -684,7 +684,7 @@
 		"constant": 8
 	},
 	{
-		"orderId": 1178,
+		"orderId": 1173,
 		"title": "QZKago Requiem",
 		"genre": 4,
 		"isDX": false,
@@ -693,7 +693,7 @@
 		"constant": 9
 	},
 	{
-		"orderId": 1199,
+		"orderId": 1194,
 		"title": "Latent Kingdom",
 		"genre": 4,
 		"isDX": true,
@@ -702,7 +702,7 @@
 		"constant": 9
 	},
 	{
-		"orderId": 1203,
+		"orderId": 1198,
 		"title": "raputa",
 		"genre": 4,
 		"isDX": true,
@@ -711,7 +711,7 @@
 		"constant": 9
 	},
 	{
-		"orderId": 1205,
+		"orderId": 1200,
 		"title": "the EmpErroR",
 		"genre": 4,
 		"isDX": false,
@@ -720,7 +720,7 @@
 		"constant": 9
 	},
 	{
-		"orderId": 1241,
+		"orderId": 1236,
 		"title": "7 Wonders",
 		"genre": 4,
 		"isDX": true,
@@ -729,7 +729,7 @@
 		"constant": 9
 	},
 	{
-		"orderId": 1244,
+		"orderId": 1239,
 		"title": "PANDORA PARADOXXX",
 		"genre": 4,
 		"isDX": false,
@@ -738,7 +738,7 @@
 		"constant": 9
 	},
 	{
-		"orderId": 1247,
+		"orderId": 1242,
 		"title": "World's end loneliness",
 		"genre": 4,
 		"isDX": true,
@@ -747,7 +747,7 @@
 		"constant": 9
 	},
 	{
-		"orderId": 1264,
+		"orderId": 1259,
 		"title": "躯樹の墓守",
 		"genre": 4,
 		"isDX": true,
@@ -756,7 +756,7 @@
 		"constant": 9
 	},
 	{
-		"orderId": 1332,
+		"orderId": 1327,
 		"title": "Schwarzschild",
 		"genre": 4,
 		"isDX": false,
@@ -765,7 +765,7 @@
 		"constant": 9
 	},
 	{
-		"orderId": 1357,
+		"orderId": 1352,
 		"title": "sølips",
 		"genre": 4,
 		"isDX": true,
@@ -774,7 +774,7 @@
 		"constant": 9
 	},
 	{
-		"orderId": 1362,
+		"orderId": 1357,
 		"title": "宙天",
 		"genre": 4,
 		"isDX": true,
@@ -783,7 +783,7 @@
 		"constant": 9
 	},
 	{
-		"orderId": 1365,
+		"orderId": 1360,
 		"title": "World's end BLACKBOX",
 		"genre": 4,
 		"isDX": true,
@@ -792,7 +792,7 @@
 		"constant": 9
 	},
 	{
-		"orderId": 1367,
+		"orderId": 1362,
 		"title": "Xaleid◆scopiX",
 		"genre": 4,
 		"isDX": true,
