@@ -1,0 +1,23 @@
+[
+	{
+		"title": "What's up? Pop!",
+		"artist": "Capchii",
+		"genre": 1,
+		"jacket": "dist/jackets/aa800376387ce910.png",
+		"isDX": true,
+		"levels": {
+			"basic": "6.0",
+			"advanced": "8.5",
+			"expert": "12.0",
+			"master": "13.9",
+			"remaster": "14.7"
+		},
+		"noteCounts": {
+			"basic": "278",
+			"advanced": "466",
+			"expert": "680",
+			"master": "1042",
+			"remaster": "1355"
+		}
+	}
+]
